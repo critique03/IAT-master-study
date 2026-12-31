@@ -37,7 +37,7 @@ Progress on the study pages is saved in the browser. It stays on that device and
 The Physics page needs an internet connection to show its equations.
 Built with
 HTML, CSS and plain JavaScript, with no framework
-KaTeX for the Physics equations
+LaTeX for the Physics equations
 Python scripts to build the study pages and Playwright to test them
 Claude as the AI assistant for writing, building and checking
 Planned
